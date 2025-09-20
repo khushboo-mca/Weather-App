@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= Main Weather Container ================= -->
+  <div class="mainbox">
+    
+    <!-- Background Image -->
+    <img src="images/drizzle.webp" alt="Weather Background" class="background-img">
+
+    <!-- Title -->
+    <h1>Weather</h1>
+    <h2>Forecasts</h2>
+
+    <!-- Start Button -->
+    <button id="startBtn">Start</button>
+
+    <!-- ================= Search Box ================= -->
+    <div class="searchBox">
+      <input type="text" placeholder="Enter your city" id="inputfield">
+      <img src="search.png" id="searchIcon" alt="Search Icon">
+    
+    </div>
+
+    <!-- ================= Weather Icon & Description ================= -->
+    <div class="iconBox">
+      <img src="images/clear.jpg" alt="Weather Icon" id="weatherIcon">
+      <p id="description">Description</p>
+    </div>
+
+    <!-- ================= Temperature & City ================= -->
+    <div class="temperBox">
+      <h1 id="temper">0°C</h1>
+      <h2 id="city">New York</h2>
+    </div>
+
+    <!-- ================= Extra Details (Humidity) ================= -->
+    <div class="extraDetails">
+      <div class="humidity">
+        <img src="images/humidity.jpg" id="humidityIcon" alt="Humidity Icon">
+        <div class="humidityData">
+          <p id="humidityper">0%</p>
+          <p>Humidity</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ================= Error Section ================= -->
+  <div class="errorBox">
+    <h1>404</h1>
+    <p>Oops! Page Not Found</p>
+    <p id="info">The page you're looking for doesn't exist or has been moved.</p>
+    <button id="homeBtn">Go Home</button>
+  </div>
+
+  <!-- ================= Script ================= -->
+  <script src="script.js"></script>
+
+</body>
+</html>
